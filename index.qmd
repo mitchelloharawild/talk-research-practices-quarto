@@ -10,6 +10,15 @@ format:
 callout-appearance: simple
 editor_options: 
   chunk_output_type: console
+pagetitle: "Research practices: Quarto"
+date: 2023-09-27
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "Monash University workshop"
+  event-place: "Melbourne, Australia"
+  genre: "Workshop"
+slides-hub:
+  slug: research-practices-quarto
 ---
 
 ## {}
