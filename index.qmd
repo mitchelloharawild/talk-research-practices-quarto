@@ -17,7 +17,8 @@ citation:
   event-title: "Monash University workshop"
   event-place: "Melbourne, Australia"
   genre: "Workshop"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: research-practices-quarto
 ---
 
